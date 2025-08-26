@@ -1,0 +1,2 @@
+Instance_Name,Num_Nodes,Num_Centers,Generation,Best_Cost,Worst_Cost,Avg_Cost,Population_Size,New_Solutions,Improvements,Time_Gen,Total_Time,Timestamp
+pmed12_1,300,10,0,67.000000,88.000000,78.100000,10,10,0,2124.806,2124.806,2025-08-25T17:26:49.517250

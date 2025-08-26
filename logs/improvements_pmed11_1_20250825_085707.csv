@@ -1,0 +1,2 @@
+Generation,Parent_Cost,Child_Cost,Improvement,Operator,Parent_Solution,Child_Solution,Timestamp
+1,69.000000,68.000000,1.000000,genetic,"[205, 151, 61, 13, 200]","[13, 200, 151, 255, 187]",2025-08-25T09:50:42.444466
